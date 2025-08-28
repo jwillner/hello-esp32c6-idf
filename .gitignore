@@ -1,0 +1,46 @@
+# ESP-IDF / Build-Artefakte
+/build/
+/sdkconfig
+/sdkconfig.old
+
+# IDF Component Manager (generiert)
+managed_components/
+
+# CMake
+/CMakeCache.txt
+/CMakeFiles/
+/cmake-build-*/
+# optional: nicht committen, wenn du’s nicht brauchst
+/compile_commands.json
+
+# VS Code
+.vscode/*
+!.vscode/settings.json   # settings.json im Repo behalten
+
+# IDEs & Editoren
+.idea/
+*.iml
+*.code-workspace
+.cache/
+.clangd/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.venv*/
+.env
+.env.*
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# (falls du mal PlatformIO parallel nutzt)
+.pio/
